@@ -1,4 +1,10 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.controller;
+
+import com.nguyenduchoc.bt10.entity.Role;
+import com.nguyenduchoc.bt10.entity.User;
+import com.nguyenduchoc.bt10.repository.RoleRepository;
+import com.nguyenduchoc.bt10.repository.UserRepository;
+import com.nguyenduchoc.bt10.service.TokenManager;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Email;

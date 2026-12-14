@@ -26,3 +26,14 @@ Ví dụ đăng nhập: `{"email":"user@example.test","password":"UserDemo123!"}
 Các tài khoản mẫu chỉ được tạo nếu chưa có trong H2. Database nằm ở `data/bt10.mv.db` và giữ trạng thái token qua lần khởi động lại. Đăng nhập bằng **email**.
 
 Ứng dụng chạy một luồng JWT/Nimbus; các package bài tập cũ không tham gia bản build.
+
+## Cấu trúc source
+
+- `src/main/java/com/nguyenduchoc/bt10/controller`: route web và API.
+- `src/main/java/com/nguyenduchoc/bt10/service`: JWT, tài khoản và vòng đời token.
+- `src/main/java/com/nguyenduchoc/bt10/repository`: truy cập database.
+- `src/main/java/com/nguyenduchoc/bt10/entity`: bảng người dùng, vai trò và phiên token.
+- `src/main/java/com/nguyenduchoc/bt10/security`: filter kiểm tra Bearer token.
+- `src/main/java/com/nguyenduchoc/bt10/config`: Spring Security, dữ liệu mẫu và cửa hàng.
+- `src/main/java/com/nguyenduchoc/bt10/catalog`: dữ liệu sản phẩm.
+- `src/main/resources/templates`: trang Thymeleaf; `static`: CSS, JavaScript và ảnh.

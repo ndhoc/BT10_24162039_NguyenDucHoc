@@ -1,4 +1,6 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.repository;
+
+import com.nguyenduchoc.bt10.entity.AuthSession;
 
 import jakarta.persistence.LockModeType;
 import java.util.Optional;

@@ -1,4 +1,9 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.config;
+
+import com.nguyenduchoc.bt10.security.JwtAuthenticationFilter;
+import com.nguyenduchoc.bt10.service.CustomUserDetailsService;
+import com.nguyenduchoc.bt10.service.JwtService;
+import com.nguyenduchoc.bt10.service.TokenManager;
 
 import jakarta.servlet.DispatcherType;
 import org.springframework.context.annotation.Bean;

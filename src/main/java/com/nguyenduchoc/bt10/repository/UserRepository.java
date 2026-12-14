@@ -1,4 +1,6 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.repository;
+
+import com.nguyenduchoc.bt10.entity.User;
 
 import java.util.Optional;
 import java.util.List;

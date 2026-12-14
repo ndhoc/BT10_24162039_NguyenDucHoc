@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.entity;
 
 import org.hibernate.annotations.Nationalized;
 

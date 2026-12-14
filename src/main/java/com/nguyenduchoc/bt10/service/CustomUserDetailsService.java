@@ -1,4 +1,7 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.service;
+
+import com.nguyenduchoc.bt10.entity.User;
+import com.nguyenduchoc.bt10.repository.UserRepository;
 
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.service;
 
 import com.nimbusds.jose.JWSAlgorithm;
 import com.nimbusds.jose.JWSHeader;

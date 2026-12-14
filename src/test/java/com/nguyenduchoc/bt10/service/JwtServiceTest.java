@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.service;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;

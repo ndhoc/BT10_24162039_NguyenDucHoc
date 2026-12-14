@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10;
+package com.nguyenduchoc.bt10.catalog;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;

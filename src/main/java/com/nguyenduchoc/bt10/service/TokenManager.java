@@ -1,4 +1,7 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.service;
+
+import com.nguyenduchoc.bt10.entity.AuthSession;
+import com.nguyenduchoc.bt10.repository.AuthSessionRepository;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;

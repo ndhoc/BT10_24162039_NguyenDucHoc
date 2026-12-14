@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10.auth;
+package com.nguyenduchoc.bt10.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -29,7 +29,7 @@ public class AuthSession {
 
     protected AuthSession() {}
 
-    AuthSession(String email, String accessJti, String refreshHash, Instant refreshExpiresAt) {
+    public AuthSession(String email, String accessJti, String refreshHash, Instant refreshExpiresAt) {
         this.email = email;
         this.accessJti = accessJti;
         this.refreshHash = refreshHash;
