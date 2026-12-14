@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: bt10-jwt
+  datasource:
+    url: jdbc:h2:file:./data/bt10;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  thymeleaf:
+    cache: false
+server:
+  port: ${SERVER_PORT:8088}
+security:
+  jwt:
+    secret-key: ${JWT_SECRET_KEY:bt10-development-secret-change-before-production-2026}
+    expiration-time: 3600000
+    refresh-expiration-time: 604800000
