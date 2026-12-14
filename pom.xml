@@ -16,7 +16,7 @@
   <build>
     <resources>
       <resource><directory>src/main/resources</directory><includes>
-        <include>application.yml</include><include>templates/login.html</include><include>templates/register.html</include><include>templates/storefront/**</include><include>static/**</include>
+        <include>application.yml</include><include>data/**</include><include>templates/login.html</include><include>templates/register.html</include><include>templates/storefront/**</include><include>static/**</include>
       </includes></resource>
     </resources>
     <plugins>

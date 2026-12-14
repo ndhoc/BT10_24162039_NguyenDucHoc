@@ -1,6 +1,6 @@
 package com.nguyenduchoc.bt10.config;
 
-import com.nguyenduchoc.bt10.catalog.ShopCatalog;
+import com.nguyenduchoc.bt10.data.ShopCatalog;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import tools.jackson.databind.json.JsonMapper;

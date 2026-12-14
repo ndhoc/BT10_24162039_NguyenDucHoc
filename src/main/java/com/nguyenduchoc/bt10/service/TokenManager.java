@@ -1,6 +1,7 @@
 package com.nguyenduchoc.bt10.service;
 
 import com.nguyenduchoc.bt10.entity.AuthSession;
+import com.nguyenduchoc.bt10.dto.TokenPair;
 import com.nguyenduchoc.bt10.repository.AuthSessionRepository;
 
 import java.nio.charset.StandardCharsets;
@@ -18,8 +19,6 @@ import org.springframework.http.HttpStatus;
 
 @Service
 public class TokenManager {
-    public record TokenPair(String token, String refreshToken, long expiresInSeconds) {}
-
     private final AuthSessionRepository sessions;
     private final CustomUserDetailsService users;
     private final JwtService jwt;

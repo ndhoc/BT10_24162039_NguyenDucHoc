@@ -1,6 +1,6 @@
 package com.nguyenduchoc.bt10.controller;
 
-import com.nguyenduchoc.bt10.catalog.ShopCatalog;
+import com.nguyenduchoc.bt10.data.ShopCatalog;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;

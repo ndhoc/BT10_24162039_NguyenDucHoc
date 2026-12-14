@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10.catalog;
+package com.nguyenduchoc.bt10.data;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
@@ -15,7 +15,7 @@ public class ShopCatalog {
     private final List<Item> items;
 
     public ShopCatalog(JsonMapper json) {
-        try (var input = new ClassPathResource("static/bt10-products.json").getInputStream()) {
+        try (var input = new ClassPathResource("data/bt10-products.json").getInputStream()) {
             items = List.of(json.readValue(input, Item[].class));
         } catch (IOException e) {
             throw new UncheckedIOException("Cannot load the BT5 product catalog", e);

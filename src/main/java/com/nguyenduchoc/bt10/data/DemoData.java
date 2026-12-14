@@ -1,4 +1,4 @@
-package com.nguyenduchoc.bt10.config;
+package com.nguyenduchoc.bt10.data;
 
 import com.nguyenduchoc.bt10.entity.Role;
 import com.nguyenduchoc.bt10.entity.User;
