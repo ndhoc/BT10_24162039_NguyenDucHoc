@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký · BT10</title>
+  <link rel="stylesheet" th:href="@{/css/login.css}">
+  <script th:src="@{/js/bt10-auth.js}" defer></script>
+  <script th:src="@{/js/bt10-register.js}" defer></script>
+</head>
+<body class="register-page">
+  <main class="shell">
+    <aside class="visual" aria-hidden="true"><div class="visual-copy"><span>BT10 · JWT</span><h2>Bắt đầu trải nghiệm<br>cùng cửa hàng.</h2><p>Tạo tài khoản để đăng nhập và khám phá sản phẩm.</p></div></aside>
+    <section class="panel" aria-labelledby="title">
+      <div class="mark" aria-hidden="true">10</div>
+      <span class="eyebrow">TẠO TÀI KHOẢN</span>
+      <h1 id="title">Đăng ký</h1>
+      <p class="intro">Điền thông tin để tạo tài khoản USER.</p>
+      <p id="register-error" class="alert" role="alert" hidden></p>
+      <form id="register-form">
+        <label for="fullName">Họ và tên</label>
+        <input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="120" placeholder="Nguyễn Văn A" required>
+        <label for="email">Địa chỉ email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="ban@example.com" required>
+        <label for="password">Mật khẩu</label>
+        <div class="password-field"><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="100" placeholder="Ít nhất 8 ký tự" required><button class="toggle-password" type="button" aria-controls="password" aria-label="Hiện mật khẩu">Hiện</button></div>
+        <label for="confirmPassword">Xác nhận mật khẩu</label>
+        <div class="password-field"><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="100" placeholder="Nhập lại mật khẩu" required><button class="toggle-password" type="button" aria-controls="confirmPassword" aria-label="Hiện mật khẩu">Hiện</button></div>
+        <button class="submit-button" type="submit">Tạo tài khoản <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="hint">Đã có tài khoản? <a th:href="@{/login}">Đăng nhập</a></p>
+      <p class="hint"><a th:href="@{/}">← Về trang chủ</a></p>
+    </section>
+  </main>
+</body>
+</html>
